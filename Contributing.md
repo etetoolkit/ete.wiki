@@ -1,6 +1,3 @@
-Contributing to ETE
-===================
-
 BUG reports, Feature Request and General discussion
 ---------------------------------------------------------
 
