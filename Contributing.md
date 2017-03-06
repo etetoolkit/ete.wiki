@@ -15,15 +15,14 @@ Pull Requests (either code or documentation)
 Contributions to the main code, unit-tests and documentation are very
 welcome. The preferred procedure is: 
 
-1. Clone the master branch
-2. Add features or correct bugs as necessary (keep your branch in sync with the upstream master branch)
-2.1 For new features, add doc string documentation and unitests functions where necessary.
-2.2 For new modules, add documentation, unittests and a tutorial section. 
-3. Send a Pull Request for code review and discussion
-
+* Clone the master branch
+* Add features or correct bugs as necessary (keep your branch in sync with the upstream master branch)
+ * For new features, add doc string documentation and unittests functions where necessary.
+ * For new modules, add documentation, unittests and a tutorial section. 
+* Send a Pull Request for code review and discussion
 
 Running tests (development version)
------------------------------------
+--------------------------------------
 
 In order to run the tests, first clone ete::
 
