@@ -21,36 +21,24 @@ welcome. The preferred procedure is:
 Running tests (development version)
 --------------------------------------
 
-In order to run the tests, first clone ete::
-
-    git clone https://github.com/jhcepas/ete
-
-then while having a ``virtualenv`` active or while using some other python container run::
-
-    pip install -e ete/
-
-If this finished without errors you can install the necessary tools using::
-
-    ete3 build install_tools
-
-And again if everything finished without errors, tests can finally be executed with::
-
-    python -m ete3.test.test_all
-
-
-Coverage report
----------------
+In order to run the tests, first clone ete and install ETE and external tools under a clean virtual/conda environment: 
+```bash
+conda create -n ete_test
+conda install -c etetoolkit ete3 ete3_external_apps
+git clone https://github.com/jhcepas/ete
+pip install -e ete/
+```
+Then run all tests:
+ 
+```bash
+python -m ete3.test.test_all
+```
 
 In addition to the test execution above, if you wish to calculate test coverage, first install ``coverage``::
 
-    pip install coverage
-
-and then run::
-
-    coverage run -m ete3.test.test_all
-
-If in addition you want a pretty html report of test coverage run::
-
-    coverage html
-
+```bash
+conda install coverage
+coverage run -m ete3.test.test_all
+coverage html
+```
 and use a web-browser to open ``htmlcov/index.html``.
