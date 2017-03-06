@@ -27,4 +27,6 @@ Getting started with ETE
 
 Some project ideas
 ----------------------
+
+
 http://obf.github.io/GSoC/ideas/#ete-toolkit
