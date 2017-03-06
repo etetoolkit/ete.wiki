@@ -10,7 +10,11 @@ General guidelines
 
 Getting started on ETE
 --------------------------
-coming soon...
+
+* Try first as an user: Download and (install)[http://etetoolkit.org/download/] ETE. Go through the [tutorial](http://etetoolkit.org/docs/latest/tutorial/index.html) and learn how to use it. Get your hands dirty with the examples.  
+* Learn how to contribute to ETE: Read [these guidelines](Contributing) and try to make small changes to the main code or documentation. Use git to track your changes and, if those are significant, try sending a Pull Request. 
+
+more coming soon...
 
 ETE ideas
 ------------
