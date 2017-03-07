@@ -1,6 +1,8 @@
 General guidelines
 --------------------------
 
+* GSoC 2017 [timeline](https://developers.google.com/open-source/gsoc/timeline/) and students [manual](https://developers.google.com/open-source/gsoc/resources/manual)
+
 * General [expectations](https://wiki.python.org/moin/SummerOfCode/Expectations
 ) from students in the GSoC program 
 
