@@ -24,7 +24,7 @@ Getting started with ETE
 
 * *Try first as an user*: If you are new to ETE, download and [install](http://etetoolkit.org/download/) ETE. Go through the [tutorial](http://etetoolkit.org/docs/latest/tutorial/index.html), [tools documentation](http://etetoolkit.org/documentation/tools/) and [cookbooks](http://etetoolkit.org/cookbook). Learn how to use it and get your hands dirty with the examples.  
 
-* *Learn how to contribute to ETE*: Read [these guidelines](Contributing) and try to make small changes to the main code or documentation. You can even try to solve any open [issue](https://github.com/etetoolkit/ete/issues). Use git to track your changes and, if those are significant, try sending a Pull Request. 
+* *Learn how to contribute to ETE*: Read [these guidelines](Contributing) and try to make small changes to the main code or documentation. You can even try to solve any open [issue](https://github.com/etetoolkit/ete/issues). Use git to track your changes and, if those are relevant, try sending a Pull Request. 
 
 
 Some project ideas
