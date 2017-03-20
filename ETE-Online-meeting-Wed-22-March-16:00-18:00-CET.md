@@ -4,7 +4,7 @@ Official application deadline for GSoC projects starts today (March 20th) and en
 
 If you want to propose/discuss a new project, feature, or future ETE direction, this is also the right time!
 
-- **What**: Discuss ETE GSoC projects, future directions and features 
+- **What**: Online meeting to discuss ETE GSoC projects, future directions and features 
 - **Who**: ETE GSoC mentors, developers, users and GSoC applicants
 - **Where**: https://gitter.im/etetoolkit/ete
 - **When**: Wed 22 2017, from 16:00 to 18:00 CET
