@@ -7,7 +7,6 @@ If you want to propose/discuss a new project, feature, or future ETE direction, 
 - **What**: Online meeting to discuss ETE GSoC projects, future directions and features 
 - **Who**: ETE GSoC mentors, developers, users and GSoC applicants
 - **Where**: https://gitter.im/etetoolkit/ete
-- **When**: Wed 22 2017, from 16:00 to 18:00 CET
-https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=3&day=22&hour=15&min=0&sec=0&p1=991&p2=137&p3=771&p4=43&p5=31
+- **When**: Wed 22 2017, from 16:00 to 18:00 CET [(Worldclock)](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=3&day=22&hour=15&min=0&sec=0&p1=991&p2=137&p3=771&p4=43&p5=31)
  
 
