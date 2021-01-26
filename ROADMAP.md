@@ -1,5 +1,4 @@
 # ETE 4.0
-- release date: mid-late 2020
 - we expect to cover the following:
   - full Python 3 support (dropping 2.7 compatibility)
   - Improve installation, releasing systems and packaging
