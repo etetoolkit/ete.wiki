@@ -24,6 +24,7 @@ Running tests (development version)
 In order to run the tests, first clone ete and install ETE and external tools under a clean virtual/conda environment: 
 ```bash
 conda create -n ete_test
+conda activate ete_test
 conda install -c etetoolkit ete3 ete3_external_apps
 git clone https://github.com/jhcepas/ete
 pip install -e ete/
