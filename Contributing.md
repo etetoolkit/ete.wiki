@@ -13,8 +13,8 @@ welcome. The preferred procedure is:
 
 * Clone the repository.
 * Add features or correct bugs as necessary (keep your branch in sync with the upstream branch).
-** For new features, add doc string documentation and unittests functions where necessary.
-** For new modules, add documentation, unittests and a tutorial section. 
+  * For new features, add doc string documentation and unittests functions where necessary.
+  * For new modules, add documentation, unittests and a tutorial section. 
 * Send a Pull Request for code review and discussion.
 
 
