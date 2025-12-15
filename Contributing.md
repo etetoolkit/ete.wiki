@@ -1,4 +1,4 @@
-# BUG reports, Feature Request and General discussion
+# BUG reports, Feature Requests and General Discussion
 
 The preferred way to report a problem or request/disccuss new features
 is by opening a new issue at https://github.com/etetoolkit/ete/issues
@@ -18,27 +18,16 @@ welcome. The preferred procedure is:
 * Send a Pull Request for code review and discussion.
 
 
-# Running tests (development version)
+# Running tests
 
-To run the tests, after you have a local installation (see
-[README.md](https://github.com/etetoolkit/ete/blob/ete4/README.md) for details), you can:
+To run the tests, after you have a local installation (`pip install -e .[test]` or similar, see [README.md](https://github.com/etetoolkit/ete/blob/ete4/README.md) for details), you can run the tests with:
 
 ```sh
-python -m unittest tests.test_arraytable
-python -m unittest tests.test_clustertree
-python -m unittest tests.test_gtdbquery
-python -m unittest tests.test_interop
-python -m unittest tests.test_phylotree
-python -m unittest tests.test_seqgroup
-python -m unittest tests.test_tree
-python -m unittest tests.test_treediff
-python -m unittest tests.test_orthologs_group_delineation
-python -m unittest tests.test_ncbiquery
-python -m unittest tests.test_nexus
+./run_tests.py
 ```
 
-Eventually we will fix the remaining tests, and then we expect to run them all with:
+To see all the available options for running the tests, use:
 
 ```sh
-python -m unittest tests.test_all
+./run_tests.py -h
 ```
